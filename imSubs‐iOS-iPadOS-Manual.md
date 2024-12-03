@@ -1,1 +1,1 @@
-### imSubs‐iOS/iPadOS
+### imSubs‐iOS iPadOS
